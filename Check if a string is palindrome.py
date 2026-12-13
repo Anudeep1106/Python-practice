@@ -6,3 +6,4 @@ if s2 == s1:
     print("palindrome")
 else:
     print("not palindrome")
+print("bye")
